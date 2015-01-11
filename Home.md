@@ -7,9 +7,9 @@ Relevant Discuss Threads
 * [Run tests without leaving Atom](https://discuss.atom.io/t/run-tests-without-leaving-atom/1730/7)
 
 
-Similar extensions:
+###Similar extensions:
 
-###Atom Runner
+####Atom Runner
 
 [Atom Runner](https://github.com/lsegal/atom-runner)
 
