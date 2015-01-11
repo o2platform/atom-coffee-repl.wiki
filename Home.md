@@ -1,5 +1,13 @@
 Welcome to the atom-coffee-repl wiki!
 
+Similar extensions:
+
+* [Atom Runner](https://github.com/lsegal/atom-runner)
+
+Difference: code is not executed under the Atom context:
+
+![image](https://cloud.githubusercontent.com/assets/656739/5695949/9dccf564-99b1-11e4-8882-fc17101a486c.png)
+
 
 Relevant Discuss Threads
 * [Sublime REPL package alternative](https://discuss.atom.io/t/sublime-repl-package-alternative/14188/2)
